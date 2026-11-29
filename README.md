@@ -1,7 +1,7 @@
 <!-- GitHub profile README for bwhite001.
      Published with assets/ to bwhite001/vk4brw-qrz on every push. To show it on the
      GitHub profile it would also need a public repo named exactly: bwhite001
-     Replace each [..._URL] with the repo link, or delete projects that aren't public. -->
+ -->
 
 <p align="center">
   <img src="assets/vk4brw-banner.png" alt="VK4BRW - Radio, Code, AI" width="100%">
@@ -17,10 +17,12 @@ I'm Secretary of the [Ipswich & District Radio Club (VK4WIP)](https://ipswichrad
 
 | Project | What it does |
 |---|---|
-| [Standard licence practice exams]([PRACTICE_PORTAL_URL]) | Online practice portal with random questions for VK4WIP's Standard upgrade course |
-| [IC-705 AI control]([IC705_MCP_URL]) | MCP server that lets an AI assistant read and change Icom IC-705 settings over CI-V |
-| [MeshCore AI control]([MESHCORE_MCP_URL]) | The same idea for a MeshCore LoRa mesh node |
-| [Flipper Zero fox beacon]([FOX_BEACON_URL]) | Low-power ARDF fox-hunting beacon for club events |
+| Licence practice exams: [Standard](https://standard.vk4wip.org.au/) ([code](https://github.com/bwhite001/vk4wip-standard-practice)), [Advanced](https://advanced.vk4wip.org.au/) ([code](https://github.com/bwhite001/vk4wip-advanced-practice)), [Regulations](https://regulations.vk4wip.org.au/) ([code](https://github.com/bwhite001/vk4wip-regulations-practice)) | Random practice papers for the ACMA amateur radio exams |
+| [Dirk's Guide: Introduction to Radio](https://bwhite001.github.io/dirks-guide/) ([code](https://github.com/bwhite001/dirks-guide)) | 20 short lessons, quizzes and printable sheets for VK4WIP newcomers |
+| [RaceTracker Pro](https://bwhite001.github.io/RaceTrackers/) ([code](https://github.com/bwhite001/RaceTrackers)) | Offline-first app for tracking runners at race checkpoints |
+| [Club channel list for handhelds](https://github.com/bwhite001/chirp-handhelds) | CHIRP channel list for VK4WIP members' Baofeng and Quansheng radios |
+
+Also on the bench: AI control for my IC-705 over CI-V, the same for a MeshCore LoRa node, and a Flipper Zero ARDF fox beacon.
 
 ### On air
 
